@@ -10,11 +10,18 @@ Clark, D., Fulton, G., Ontengco, J., Lachance, T., & Sutton, J. (2019). Moose-Mo
 3-5 sentence summary
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Highway Safety, Wildlife Ecology, Citizen Science
+*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Gourmands
 
 *Obligation / Motivation for publishing the data:*  The goal is to reduce wildlife loss and make highways safer.
 
-Potential ways that the domains will use the data; Quality (this will vary – we’ll discuss in class); Lineage (provenance); Size; Type / Format; Rate of Change; Lifespan; Potential audiences.
+*Potential ways that the domains will use the data:* These data may be used to identify sections of highway that need wildlife collision mitigation, map wildlife movement, identify locations of rare species, engage citizens in data collection, accurately track road-killed animal salvage by citizens. 
+*Quality (this will vary – we’ll discuss in class):*
+*Lineage (provenance):*
+*Size:*
+*Type / Format:* Available for download in CSV format though download takes a really long time.
+*Rate of Change:*
+*Lifespan:*
+*Potential audiences:*
 
 Positive aspects of the published data.
 
