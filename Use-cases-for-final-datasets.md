@@ -39,16 +39,16 @@ Challenges that will face data publishers, users, or meeting best practices over
 Requirements for DWBP: Select two requirements for your data source, and justify why this is a requirement (~3 sentences) (See: https://www.w3.org/TR/dwbp-ucr/#requirements-1 (Links to an external site.)Links to an external site. )
 
 ### Use Case 2 draft
-**Dataset:** Idaho Roadkill -- https://idfg.idaho.gov/species/roadkill/list
+**Dataset:** 2012 Cincinnati Roadkill (311 service) -- https://data.cincinnati-oh.gov/Thriving-Healthy-Neighborhoods/roadkill/wdw5-d4i2
 
-3-5 sentence summary
+The City of Cincinnati collected roadkill (or dead animal) data in 2012 using a 311 service (possible SeeClickFix).  The dataset is now available from the City of Cincinnati's open data portal.  Need to write more...
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
+*Domains:* Public Health, Lost Pet Searching, Wildlife Ecologists.
 
-*Obligation / Motivation for publishing the data:*  The goal is to reduce wildlife loss and make highways safer.
+*Obligation / Motivation for publishing the data:*  City data published as part of the open data initiative.
 
-*Potential ways that the domains will use the data:* These data may be used to identify sections of highway that need wildlife collision mitigation, map wildlife movement, identify locations of rare species, engage citizens in data collection, accurately track road-killed animal salvage by citizens. 
+*Potential ways that the domains will use the data:* These data may be used to 
 
 *Quality (this will vary – we’ll discuss in class):*
 
