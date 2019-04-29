@@ -7,7 +7,7 @@ Government Departments,
 Citizen Scientists,
 Researchers,
 Insurance Companies,
-Citizens,
+Citizens
  
 ### Law Enforcement: 
 **Story**: As an officer nearing retirement, and who has been serving since the days of mimeographed reports and typewritten forms, I want an interface that has big buttons and fonts so the forms are easy to see and fill out. The goddamn buttons on the phone my daughter gave me are so small!
