@@ -11,10 +11,14 @@ Citizens,
  
 ### Law Enforcement: 
 **Story**: As an officer nearing retirement, and who has been serving since the days of mimeographed reports and typewritten forms, I want an interface that has big buttons and fonts so the forms are easy to see and fill out. The goddamn buttons on the phone my daughter gave me are so small!
- 
+
+**Features:** simplicity, interoperability
+
 ### Governmental Departments: 
 Such as Fish and Wildlife, Ecology, Corrections, and Transportation. 
 We need to coordinate an incident with several departments, including responding law enforcement officers to the scene, the organization responsible for removing the carcass, and the policy wonks in the state capital who care about the big picture. Each group is responsible for a different aspect of the event, and events need to be coordinated between organizations. It is important that each event be recorded only once. 
+
+**Features: **Highly accurate location data, 
 
 **Story**: When drafting the annual Department of Fish and Wildlife Conservation Strategy, it’s important for us to monitor all kinds of human-wildlife interaction. Our department’s funding only allows us to track encounters that involve certain “strategy species” like grey wolves and black-tailed deer. A comprehensive bank with data from multiple departments will help us see the big picture and potentially expand the scope of our conservation efforts.
 
