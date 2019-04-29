@@ -27,7 +27,7 @@ We need to coordinate an incident with several departments, including responding
 ### Citizen Scientists: 
 **Story**: As someone who cares about the environment, I want to be able to snap a photo of an animal on the side of the road and send it to the database with a geolocation data and some other basic statistics. I also want to be reassured that my contribution is making a difference. 
 
-**Features:**Ease of use. Help identifying characteristics of animals (sex, species, age class). Feedback message to confirm submission. 
+**Features:** Ease of use. Help identifying characteristics of animals (sex, species, age class). Feedback message to confirm submission. 
  
 ### Research User: 
 **Story**: As someone interested in aggregating data from various regions of the country to answer my questions, I want data that works together even though it is from different sources. I also want to choose from a lot of detailed information about the circumstances of the death, such as speed limit, road conditions, road type etc. I am also very concerned with accuracy and need assurances that data is trustworthy.
