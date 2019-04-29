@@ -4,28 +4,69 @@ Clark, D., Fulton, G., Ontengco, J., Lachance, T., & Sutton, J. (2019). Moose-Mo
 
 **Abstract:** Moose-motor vehicle collisions (MMVC) are especially dangerous to vehicle occupants because of the height and mass of the animal, which often collapses the roof and has a direct impact into the passenger compartment. Public data on MMVC were obtained from the states of New England (NE), and trauma registry data from centers in NH and ME. For all of NE, the annual incidence of reported MMVC has declined from a peak of >1,200 in 1998, but has still averaged >500 over the last 5 years, predominantly in ME, NH, and VT. Public education may have contributed to the decline, but the moose population has also apparently decreased due to environmental changes. In NE, MMVCs are most frequent in the summer months and evening hours. Maine data on crashes involving wild ungulates from 2003 to 2017 document 50,281 collisions with deer and 7,061 collisions with moose; 26 of the latter (0.37%) resulted in a human fatality. Logistic regression models demonstrate that vehicle occupant mortality, after controlling for multiple factors related to vehicle speed, is greatly increased when striking a moose rather than a deer (odds ratio [OR] 13.4, 95% CI 6.3, 28.7). In these data, there were no fatalities among occupants of Swedish cars, which are specifically engineered to tolerate MMVC. Three NH/ME trauma centers registered 124 cases of MMVC: median Injury Severity Score was 9; 5 patients died (4%); and 76 patients (61%) had injuries of the head, face, and/or cervical spine. Moose-motor vehicle collisions remain a frequent and serious hazard to motor vehicle occupants in northern NE. Trauma services should recognize characteristic injury patterns. Continuing public education, cautious driving, and moose herd management are warranted.
 
-### Case study draft
+### Use Case 1 draft
 **Dataset:** Idaho Roadkill -- https://idfg.idaho.gov/species/roadkill/list
 
 3-5 sentence summary
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Gourmands
+*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
 
 *Obligation / Motivation for publishing the data:*  The goal is to reduce wildlife loss and make highways safer.
 
 *Potential ways that the domains will use the data:* These data may be used to identify sections of highway that need wildlife collision mitigation, map wildlife movement, identify locations of rare species, engage citizens in data collection, accurately track road-killed animal salvage by citizens. 
+
 *Quality (this will vary – we’ll discuss in class):*
+
 *Lineage (provenance):*
+
 *Size:*
+
 *Type / Format:* Available for download in CSV format though download takes a really long time.
+
 *Rate of Change:*
+
 *Lifespan:*
-*Potential audiences:*
 
-Positive aspects of the published data.
+*Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Citizen Scientists, Homeowners, Roadkill Gourmands.
 
-Negative aspects of the published data.
+*Positive aspects of the published data:*
+
+*Negative aspects of the published data:*  It takes over 30 minutes to download even small amounts of data.
+
+Challenges that will face data publishers, users, or meeting best practices over time. See: https://www.w3.org/TR/dwbp-ucr/#general-challenges (Links to an external site.)Links to an external site.
+
+Requirements for DWBP: Select two requirements for your data source, and justify why this is a requirement (~3 sentences) (See: https://www.w3.org/TR/dwbp-ucr/#requirements-1 (Links to an external site.)Links to an external site. )
+
+### Use Case 2 draft
+**Dataset:** Idaho Roadkill -- https://idfg.idaho.gov/species/roadkill/list
+
+3-5 sentence summary
+
+**Elements:** (that characterize the data available (or at least published in summary form) on the web)
+*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
+
+*Obligation / Motivation for publishing the data:*  The goal is to reduce wildlife loss and make highways safer.
+
+*Potential ways that the domains will use the data:* These data may be used to identify sections of highway that need wildlife collision mitigation, map wildlife movement, identify locations of rare species, engage citizens in data collection, accurately track road-killed animal salvage by citizens. 
+
+*Quality (this will vary – we’ll discuss in class):*
+
+*Lineage (provenance):*
+
+*Size:*
+
+*Type / Format:* Available for download in CSV format though download takes a really long time.
+
+*Rate of Change:*
+
+*Lifespan:*
+
+*Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Citizen Scientists, Homeowners, Roadkill Gourmands.
+
+*Positive aspects of the published data:*
+
+*Negative aspects of the published data:*  It takes over 30 minutes to download even small amounts of data.
 
 Challenges that will face data publishers, users, or meeting best practices over time. See: https://www.w3.org/TR/dwbp-ucr/#general-challenges (Links to an external site.)Links to an external site.
 
