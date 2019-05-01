@@ -7,7 +7,7 @@ Clark, D., Fulton, G., Ontengco, J., Lachance, T., & Sutton, J. (2019). Moose-Mo
 ### Use Case 1 draft
 **Dataset:** Idaho Roadkill -- https://idfg.idaho.gov/species/roadkill/list
 
-Idaho invites submissions of roadkill reports to its statewide database. Entries to this database are provided as a table arranged by date. Each entry is assigned a record number that links to the observation's record where users can find more description of the carcass. 
+Idaho invites submissions of roadkill reports to its statewide database. Entries to this database are provided as a table arranged by the record number. The record number identifies each observation and links to the full record where users can find more description of the carcass' location, state of being, and species. 
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
 *Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
@@ -16,7 +16,7 @@ Idaho invites submissions of roadkill reports to its statewide database. Entries
 
 *Potential ways that the domains will use the data:* These data may be used to identify sections of highway that need wildlife collision mitigation, map wildlife movement, identify locations of rare species, engage citizens in data collection, accurately track road-killed animal salvage by citizens. 
 
-*Quality (this will vary – we’ll discuss in class):*
+*Quality (this will vary – we’ll discuss in class):* Two major aspects of this database result in questionable data quality: a wide (indiscriminate) group of contributors and migration from paper reporting forms to digital publishing format. 
 
 *Lineage (provenance):*
 
@@ -26,11 +26,11 @@ Idaho invites submissions of roadkill reports to its statewide database. Entries
 
 *Rate of Change:*
 
-*Lifespan:*
+*Lifespan:* Earliest recorded observation is dated 
 
 *Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Citizen Scientists, Homeowners, Roadkill Gourmands.
 
-*Positive aspects of the published data:*
+*Positive aspects of the published data:* Full record view allows for detailed data collection and information sharing.
 
 *Negative aspects of the published data:*  It takes over 30 minutes to download even small amounts of data.
 
