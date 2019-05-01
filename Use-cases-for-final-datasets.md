@@ -20,13 +20,13 @@ Idaho invites submissions of roadkill reports to its statewide database. Entries
 
 *Lineage (provenance):*
 
-*Size:*
+*Size:* 6MB / 45,559+ observations
 
 *Type / Format:* Available for download in CSV format though download takes a really long time.
 
-*Rate of Change:*
+*Rate of Change:* New observations added daily.
 
-*Lifespan:* Earliest recorded observation is dated 
+*Lifespan:* Earliest recorded observation is dated 1963
 
 *Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Citizen Scientists, Homeowners, Roadkill Gourmands.
 
@@ -54,7 +54,7 @@ The City of Cincinnati collected roadkill (or dead animal) data in 2012 using a 
 
 *Lineage (provenance):*
 
-*Size:* 6MB / 45,559+ observations
+*Size:* 
 
 *Type / Format:* Available for download in CSV format though download takes a really long time.
 
