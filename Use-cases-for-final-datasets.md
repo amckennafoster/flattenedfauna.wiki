@@ -7,7 +7,7 @@ Clark, D., Fulton, G., Ontengco, J., Lachance, T., & Sutton, J. (2019). Moose-Mo
 ### Use Case 1 draft
 **Dataset:** Idaho Roadkill -- https://idfg.idaho.gov/species/roadkill/list
 
-3-5 sentence summary
+Idaho invites submissions of roadkill reports to its statewide database. Entries to this database are provided as a table arranged by date. Each entry is assigned a record number that links to the observation's record where users can find more description of the carcass. 
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
 *Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
