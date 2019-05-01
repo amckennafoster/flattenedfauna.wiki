@@ -54,7 +54,7 @@ The City of Cincinnati collected roadkill (or dead animal) data in 2012 using a 
 
 *Lineage (provenance):*
 
-*Size:*
+*Size:* 6MB / 45,559+ observations
 
 *Type / Format:* Available for download in CSV format though download takes a really long time.
 
