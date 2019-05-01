@@ -23,6 +23,7 @@ Nic suggested we find some more datasets to characterize for our repository, cre
 We discussed repository infrastructures and decided that CKAN (despite limited extensibility) would probably be the one we choose. Christy brought up that our project is somewhat analogous to the example repository which also chose to use CKAN. Fedora requires too much development. Nic recommended Dataverse and that we might try to set up a sample Dataverse to be hosted by Harvard. This still needs to be discussed pointedly by the group.
 
 **Team Meeting**
+
 We all chose databases to explore and create dictionaries for. These data dictionaries are meant to inform our procedure, expand our conception of use cases, and help us to create our dictionary of terms for our repository's user guide. 
 
 ---------correct if wrong--------
