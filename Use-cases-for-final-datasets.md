@@ -44,31 +44,63 @@ Requirements for DWBP: Select two requirements for your data source, and justify
 The City of Cincinnati collected roadkill (or dead animal) data in 2012 using a 311 service (possible SeeClickFix).  The dataset is now available from the City of Cincinnati's open data portal.  Need to write more...
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Public Health, Pet owners, Wildlife Ecologists.
+*Domains:* Public Health, Pets, Wildlife Ecologists.
 
 *Obligation / Motivation for publishing the data:*  City data published as part of the open data initiative.
 
 *Potential ways that the domains will use the data:* These data may be used to track and identify health hazards, look for lost pets, or study urban wildlife interactions.
 
-*Quality (this will vary – we’ll discuss in class):*
+*Quality (this will vary – we’ll discuss in class):* 
 
 *Lineage (provenance):*
 
-*Size:* 
+*Size:* 11,798 rows, 895kB
 
-*Type / Format:* Available for download in CSV format though download takes a really long time.
+*Type / Format:* Available for download in CSV, CSV for Excel, CSV for Excel (Europe), JSON, RDF, RSS, TSV for Excel, and XML
 
-*Rate of Change:*
+*Rate of Change:*  Static. Only 2012 data.
 
 *Lifespan:*
 
-*Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Citizen Scientists, Homeowners, Roadkill Gourmands.
+*Potential audiences:* Transportation engineers and managers, Wildlife ecologists, Pet owners
 
-*Positive aspects of the published data:*
+*Positive aspects of the published data:* Contains location and date variables. 
 
-*Negative aspects of the published data:*  It takes over 30 minutes to download even small amounts of data.
+*Negative aspects of the published data:*  Description field is free text entry and species identifications are never confirmed.
 
 Challenges that will face data publishers, users, or meeting best practices over time. See: https://www.w3.org/TR/dwbp-ucr/#general-challenges (Links to an external site.)Links to an external site.
 
 Requirements for DWBP: Select two requirements for your data source, and justify why this is a requirement (~3 sentences) (See: https://www.w3.org/TR/dwbp-ucr/#requirements-1 (Links to an external site.)Links to an external site. )
 
+### Use Case 3 draft
+**Dataset:** Garneau-EpiCollect-Roadkill -- 
+This dataset was created by an environmental educator using the Epicollect platform to build an App.  
+
+**Elements:** (that characterize the data available (or at least published in summary form) on the web)
+*Domains:* Wildlife Ecology, Citizen Science, Education
+
+*Obligation / Motivation for publishing the data:*  Created this dataset to connect people with nature and collect data.
+
+*Potential ways that the domains will use the data:* These data may be used to identify 'hotspots' where many animals are being killed or identify unknown populations.  The dataset could also be used as an education tool.
+
+*Quality (this will vary – we’ll discuss in class):* 
+
+*Lineage (provenance):*
+
+*Size:* 548 rows, 160kB
+
+*Type / Format:* Available for download in CSV.
+
+*Rate of Change:*  Appears to be static.  Last record is from 2015
+
+*Lifespan:* Unclear
+
+*Potential audiences:* Wildlife ecologists, Educators
+
+*Positive aspects of the published data:* Very detailed variables that include weather.
+
+*Negative aspects of the published data:*  Short time period
+
+Challenges that will face data publishers, users, or meeting best practices over time. See: https://www.w3.org/TR/dwbp-ucr/#general-challenges (Links to an external site.)Links to an external site.
+
+Requirements for DWBP: Select two requirements for your data source, and justify why this is a requirement (~3 sentences) (See: https://www.w3.org/TR/dwbp-ucr/#requirements-1 (Links to an external site.)Links to an external site. )
