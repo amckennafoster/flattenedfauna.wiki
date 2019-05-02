@@ -44,11 +44,11 @@ Requirements for DWBP: Select two requirements for your data source, and justify
 The City of Cincinnati collected roadkill (or dead animal) data in 2012 using a 311 service (possible SeeClickFix).  The dataset is now available from the City of Cincinnati's open data portal.  Need to write more...
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Public Health, Lost Pet Searching, Wildlife Ecologists.
+*Domains:* Public Health, Pet owners, Wildlife Ecologists.
 
 *Obligation / Motivation for publishing the data:*  City data published as part of the open data initiative.
 
-*Potential ways that the domains will use the data:* These data may be used to 
+*Potential ways that the domains will use the data:* These data may be used to track and identify health hazards, look for lost pets, or study urban wildlife interactions.
 
 *Quality (this will vary – we’ll discuss in class):*
 
