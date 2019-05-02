@@ -10,7 +10,7 @@ Clark, D., Fulton, G., Ontengco, J., Lachance, T., & Sutton, J. (2019). Moose-Mo
 Idaho invites submissions of roadkill reports to its statewide database. Entries to this database are provided as a table arranged by the record number. The record number identifies each observation and links to the full record where users can find more description of the carcass' location, state of being, and species. 
 
 **Elements:** (that characterize the data available (or at least published in summary form) on the web)
-*Domains:* Highway Safety, Wildlife Ecology, Citizen Science, Roadkill Salvage.
+*Domains:* Highway Safety, Wildlife Ecology, Disease Tracking, Citizen Science, Roadkill Salvage.
 
 *Obligation / Motivation for publishing the data:*  The goal is to reduce wildlife loss and make highways safer.
 
@@ -37,6 +37,8 @@ Idaho invites submissions of roadkill reports to its statewide database. Entries
 Challenges that will face data publishers, users, or meeting best practices over time. See: https://www.w3.org/TR/dwbp-ucr/#general-challenges (Links to an external site.)Links to an external site.
 
 Requirements for DWBP: Select two requirements for your data source, and justify why this is a requirement (~3 sentences) (See: https://www.w3.org/TR/dwbp-ucr/#requirements-1 (Links to an external site.)Links to an external site. )
+
+Papers: Clark et al 2019
 
 ### Use Case 2 draft
 **Dataset:** 2012 Cincinnati Roadkill (311 service) -- https://data.cincinnati-oh.gov/Thriving-Healthy-Neighborhoods/roadkill/wdw5-d4i2
