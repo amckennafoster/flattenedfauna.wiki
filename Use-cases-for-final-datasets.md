@@ -97,7 +97,7 @@ This dataset was created by an environmental educator using the Epicollect platf
 
 *Potential audiences:* Wildlife ecologists, Educators
 
-*Positive aspects of the published data:* Very detailed variables that include weather.
+*Positive aspects of the published data:* Very detailed variables that include weather.  This project may have been absorbed into Adventure Scientists
 
 *Negative aspects of the published data:*  Short time period
 
