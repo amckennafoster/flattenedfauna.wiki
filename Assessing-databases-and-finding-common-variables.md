@@ -22,3 +22,5 @@ Lillian's variables (Massachusettes (very general), Washington (very general), I
 
 [Nevada](http://data-ndot.opendata.arcgis.com/datasets/c02ff49455704f0fb64fa012ff2109d3_0)- The download is 60MB and over 100,000 rows.  The Drive has a culled version with only animal collisions ~2,000 rows.
 
+[Glacier_NP_Forest_Wildlife_Mortality_1959-2017_data](https://open.canada.ca/data/en/dataset/522ee7d2-4cf3-4c84-a55b-b03491ad62b0)- There is also a data dictionary to download.  Animal deaths in Glacier Nat'l Park,
+
