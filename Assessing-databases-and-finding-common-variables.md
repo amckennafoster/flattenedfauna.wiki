@@ -9,10 +9,12 @@ Lillian's variables (Massachusettes (very general), Washington (very general), I
 
 [Colorado](https://www.codot.gov/programs/environmental/wildlife/data/annual-roadkill-reports)- pdfs or excel docs with summarized data only.
 
+[Oregon](https://databasin.org/datasets/02a57ce048964269bb957375abcbbff2)- Aggregated data for mapping. Other western states have this too and [USGS](https://www.sciencebase.gov/catalog/item/5473761ee4b0b935bc771632) put it all together.
+
 #### Datasets collected in Google Drive
 [Vermont](http://geodata.vermont.gov/datasets/adc352f98439478d9081a6a7d563f5b2_10)- For 2006, Very nice dataset.
 
-[Garneau-private-Citizen Science](http://epicollectserver.appspot.com/project.html?name=RoadkillGarneau) [Homepage of creator](https://sites.google.com/site/daniellegarneau/home/smartphone-apps-for-wildlife-observations)
+[Garneau-private-Citizen Science](http://epicollectserver.appspot.com/project.html?name=RoadkillGarneau) An environmental educator who decided to make some apps? [Homepage of creator](https://sites.google.com/site/daniellegarneau/home/smartphone-apps-for-wildlife-observations)
 
 [Cincinnati](https://data.cincinnati-oh.gov/Thriving-Healthy-Neighborhoods/roadkill/wdw5-d4i2)
 
