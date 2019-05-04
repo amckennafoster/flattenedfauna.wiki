@@ -24,4 +24,4 @@ Lillian's variables (Massachusettes (very general), Washington (very general), I
 
 [Glacier_NP_Forest_Wildlife_Mortality_1959-2017_data](https://open.canada.ca/data/en/dataset/522ee7d2-4cf3-4c84-a55b-b03491ad62b0)- There is also a data dictionary to download.  Animal deaths in Glacier Nat'l Park,
 
-[Florida Black Bear Roadkill Data](http://myflorida-floridadisaster.opendata.arcgis.com/datasets/0fc7d491284a4d62b8802a03a68965c0_3)[Black_Bear_Roadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3144007/Black_Bear_Roadkill.xlsx)
+[Black_Bear_Roadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3144007/Black_Bear_Roadkill.xlsx)--4100+ observations with location and specimen details. Doesn't seem to be in any particular order. 
