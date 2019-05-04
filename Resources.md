@@ -8,3 +8,6 @@ Free [tool](https://www.latlong.net/convert-address-to-lat-long.html) to convert
 
 ### Resuable Data
 Extracting tables from PDFs--[Tabula](https://tabula.technology/)
+
+### Metadata Tools
+Exporting from OpenRefine includes dataset with JSON file.
