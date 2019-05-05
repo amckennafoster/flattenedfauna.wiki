@@ -4,8 +4,1100 @@
 [OrigColoradoCougarEncounters.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145068/OrigColoradoCougarEncounters.xlsx)
 
 ## After
+[ColoradoCougarRoadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145073/ColoradoCougarRoadkill.xlsx)
 
-
+## Documentation (JSON)
+```[
+  {
+    "op": "core/fill-down",
+    "description": "Fill down cells in column Sex",
+    "engineConfig": {
+      "facets": [],
+      "mode": "record-based"
+    },
+    "columnName": "Sex"
+  },
+  {
+    "op": "core/fill-down",
+    "description": "Fill down cells in column Cougar ID",
+    "engineConfig": {
+      "facets": [],
+      "mode": "record-based"
+    },
+    "columnName": "Cougar ID"
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Age using expression value.toNumber()",
+    "engineConfig": {
+      "facets": [],
+      "mode": "record-based"
+    },
+    "columnName": "Age",
+    "expression": "value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/row-star",
+    "description": "Star rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    },
+    "starred": true
+  },
+  {
+    "op": "core/row-removal",
+    "description": "Remove rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    }
+  },
+  {
+    "op": "core/row-star",
+    "description": "Star rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Dead",
+                "l": "Dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Occurrence",
+          "expression": "value",
+          "columnName": "Occurrence",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Livestock Depredation",
+                "l": "Livestock Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot killing goat",
+                "l": "Shot killing goat"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Hunter",
+                "l": "Shot/Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/hunter",
+                "l": "Shot/hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific Mort",
+                "l": "Intraspecific Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock depredation",
+                "l": "Livestock depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Found dead",
+                "l": "Found dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Pet Depredation",
+                "l": "Pet Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mortality",
+                "l": "Unknown Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Natural Mortality",
+                "l": "Natural Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Human Conflict",
+                "l": "Human Conflict"
+              }
+            },
+            {
+              "v": {
+                "v": "In town (natural mort)",
+                "l": "In town (natural mort)"
+              }
+            },
+            {
+              "v": {
+                "v": "Encounter",
+                "l": "Encounter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter Harvest",
+                "l": "Hunter Harvest"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot by hunter",
+                "l": "Shot by hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Euthanized/Lisa Wolfe",
+                "l": "Euthanized/Lisa Wolfe"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter",
+                "l": "Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunting",
+                "l": "Hunting"
+              }
+            },
+            {
+              "v": {
+                "v": "DWM Capture Mort",
+                "l": "DWM Capture Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Punctured intestine",
+                "l": "Punctured intestine"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific mortality",
+                "l": "Intraspecific mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Depredation",
+                "l": "Shot/Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mort.",
+                "l": "Unknown Mort."
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/depredation",
+                "l": "Shot/depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown mortality",
+                "l": "Unknown mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot",
+                "l": "Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Possible Intraspecific",
+                "l": "Possible Intraspecific"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    },
+    "starred": true
+  },
+  {
+    "op": "core/row-removal",
+    "description": "Remove rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Dead",
+                "l": "Dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Occurrence",
+          "expression": "value",
+          "columnName": "Occurrence",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Livestock Depredation",
+                "l": "Livestock Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot killing goat",
+                "l": "Shot killing goat"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Hunter",
+                "l": "Shot/Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/hunter",
+                "l": "Shot/hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific Mort",
+                "l": "Intraspecific Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock depredation",
+                "l": "Livestock depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Found dead",
+                "l": "Found dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Pet Depredation",
+                "l": "Pet Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mortality",
+                "l": "Unknown Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Natural Mortality",
+                "l": "Natural Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Human Conflict",
+                "l": "Human Conflict"
+              }
+            },
+            {
+              "v": {
+                "v": "In town (natural mort)",
+                "l": "In town (natural mort)"
+              }
+            },
+            {
+              "v": {
+                "v": "Encounter",
+                "l": "Encounter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter Harvest",
+                "l": "Hunter Harvest"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot by hunter",
+                "l": "Shot by hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Euthanized/Lisa Wolfe",
+                "l": "Euthanized/Lisa Wolfe"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter",
+                "l": "Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunting",
+                "l": "Hunting"
+              }
+            },
+            {
+              "v": {
+                "v": "DWM Capture Mort",
+                "l": "DWM Capture Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Punctured intestine",
+                "l": "Punctured intestine"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific mortality",
+                "l": "Intraspecific mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Depredation",
+                "l": "Shot/Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mort.",
+                "l": "Unknown Mort."
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/depredation",
+                "l": "Shot/depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown mortality",
+                "l": "Unknown mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot",
+                "l": "Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Possible Intraspecific",
+                "l": "Possible Intraspecific"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    }
+  },
+  {
+    "op": "core/row-star",
+    "description": "Star rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Dead",
+                "l": "Dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Occurrence",
+          "expression": "value",
+          "columnName": "Occurrence",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Deer Kill/Shot",
+                "l": "Deer Kill/Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Depredation/Shot",
+                "l": "Depredation/Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock Depredation",
+                "l": "Livestock Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot killing goat",
+                "l": "Shot killing goat"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Hunter",
+                "l": "Shot/Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/hunter",
+                "l": "Shot/hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific Mort",
+                "l": "Intraspecific Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock depredation",
+                "l": "Livestock depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Found dead",
+                "l": "Found dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Pet Depredation",
+                "l": "Pet Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mortality",
+                "l": "Unknown Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Natural Mortality",
+                "l": "Natural Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Human Conflict",
+                "l": "Human Conflict"
+              }
+            },
+            {
+              "v": {
+                "v": "In town (natural mort)",
+                "l": "In town (natural mort)"
+              }
+            },
+            {
+              "v": {
+                "v": "Encounter",
+                "l": "Encounter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter Harvest",
+                "l": "Hunter Harvest"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot by hunter",
+                "l": "Shot by hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Euthanized/Lisa Wolfe",
+                "l": "Euthanized/Lisa Wolfe"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter",
+                "l": "Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunting",
+                "l": "Hunting"
+              }
+            },
+            {
+              "v": {
+                "v": "DWM Capture Mort",
+                "l": "DWM Capture Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Punctured intestine",
+                "l": "Punctured intestine"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific mortality",
+                "l": "Intraspecific mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Depredation",
+                "l": "Shot/Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mort.",
+                "l": "Unknown Mort."
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/depredation",
+                "l": "Shot/depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown mortality",
+                "l": "Unknown mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot",
+                "l": "Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Possible Intraspecific",
+                "l": "Possible Intraspecific"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    },
+    "starred": true
+  },
+  {
+    "op": "core/row-removal",
+    "description": "Remove rows",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Status",
+          "expression": "value",
+          "columnName": "Status",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Dead",
+                "l": "Dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown",
+                "l": "Unknown"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknwon",
+                "l": "Unknwon"
+              }
+            },
+            {
+              "v": {
+                "v": "Uncollared",
+                "l": "Uncollared"
+              }
+            },
+            {
+              "v": {
+                "v": "Alive",
+                "l": "Alive"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": true,
+          "omitError": false,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Occurrence",
+          "expression": "value",
+          "columnName": "Occurrence",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "Deer Kill/Shot",
+                "l": "Deer Kill/Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Depredation/Shot",
+                "l": "Depredation/Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock Depredation",
+                "l": "Livestock Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot killing goat",
+                "l": "Shot killing goat"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Hunter",
+                "l": "Shot/Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/hunter",
+                "l": "Shot/hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific Mort",
+                "l": "Intraspecific Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Livestock depredation",
+                "l": "Livestock depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Found dead",
+                "l": "Found dead"
+              }
+            },
+            {
+              "v": {
+                "v": "Pet Depredation",
+                "l": "Pet Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mortality",
+                "l": "Unknown Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Natural Mortality",
+                "l": "Natural Mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Human Conflict",
+                "l": "Human Conflict"
+              }
+            },
+            {
+              "v": {
+                "v": "In town (natural mort)",
+                "l": "In town (natural mort)"
+              }
+            },
+            {
+              "v": {
+                "v": "Encounter",
+                "l": "Encounter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter Harvest",
+                "l": "Hunter Harvest"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot by hunter",
+                "l": "Shot by hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Euthanized/Lisa Wolfe",
+                "l": "Euthanized/Lisa Wolfe"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunter",
+                "l": "Hunter"
+              }
+            },
+            {
+              "v": {
+                "v": "Hunting",
+                "l": "Hunting"
+              }
+            },
+            {
+              "v": {
+                "v": "DWM Capture Mort",
+                "l": "DWM Capture Mort"
+              }
+            },
+            {
+              "v": {
+                "v": "Punctured intestine",
+                "l": "Punctured intestine"
+              }
+            },
+            {
+              "v": {
+                "v": "Intraspecific mortality",
+                "l": "Intraspecific mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/Depredation",
+                "l": "Shot/Depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown Mort.",
+                "l": "Unknown Mort."
+              }
+            },
+            {
+              "v": {
+                "v": "Shot/depredation",
+                "l": "Shot/depredation"
+              }
+            },
+            {
+              "v": {
+                "v": "Unknown mortality",
+                "l": "Unknown mortality"
+              }
+            },
+            {
+              "v": {
+                "v": "Shot",
+                "l": "Shot"
+              }
+            },
+            {
+              "v": {
+                "v": "Possible Intraspecific",
+                "l": "Possible Intraspecific"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "record-based"
+    }
+  }
+]
+```
 ## Florida Black Bear Roadkill Data
 
 ### Before 
@@ -14,7 +1106,7 @@
 ### After 
 [Black_Bear_RoadkillByDecDate.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145021/Black_Bear_RoadkillByDecDate.xlsx)
 
-Documentation (JSON)
+## Documentation (JSON)
 ```[
   {
     "op": "core/text-transform",
