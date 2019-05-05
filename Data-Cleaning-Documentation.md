@@ -12,7 +12,7 @@
 ### Before
 [OrigColoradoCougarEncounters.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145068/OrigColoradoCougarEncounters.xlsx)
 
-## After
+### After
 [ColoradoCougarRoadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145073/ColoradoCougarRoadkill.xlsx)
 
 ### Documentation (JSON)
