@@ -1,5 +1,7 @@
 ### Cleaning Procedure?  This is from the R3 project.  I bolded things I think should change.
 
+**We'll need to add in details about species identification fields**
+
 All tabular datasets will be subject to cleaning prior to being made available through the repository
 
 Cleaning will include, as appropriate to each dataset:
