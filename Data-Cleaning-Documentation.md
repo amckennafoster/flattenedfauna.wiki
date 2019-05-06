@@ -18,17 +18,17 @@ When necessary, tabular data extracted from non-tabular datasets or spreadsheet 
 - Removal of footnotes and other explanatory text
     Formatting of certain value types will be standardized across all repository datasets:
 - Dates
-   *Dates will be consolidated into a single column, with values taking the format **YYYY-MMM-DD** (omitting the month and/or day elements when unavailable)
+   * Dates will be consolidated into a single column, with values taking the format **YYYY-MMM-DD** (omitting the month and/or day elements when unavailable)
 - Addresses
-   *Address components will be standardized into separate values across the following columns:
+   * Address components will be standardized into separate values across the following columns:
                 Street Address
                 City
                 State
                 Zip Code
 - Geospatial Coordinates
-   *Geospatial coordinates will be standardized for display as both:
-          ~Tuples ("(Latitude, Longitude)") in a "Location" column~ **(This is a waste of storage space)**
-           Individual coordinates in separate "Latitude" and "Longitude" columns
+   * Geospatial coordinates will be standardized for display as both:
+     * ~Tuples ("(Latitude, Longitude)") in a "Location" column~ **(This is a waste of storage space)**
+     * Individual coordinates in separate "Latitude" and "Longitude" columns
   
 
 
