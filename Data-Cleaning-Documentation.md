@@ -1110,10 +1110,13 @@
 ## Florida Black Bear Roadkill Data
 
 ### Before 
-[Black_Bear_Roadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145025/Black_Bear_Roadkill.xlsx)
+
+[Black_Bear_Roadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3148288/Black_Bear_Roadkill.xlsx)
+
 
 ### After 
 
+[FloridaBlackBearbyDate_clean.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3148281/FloridaBlackBearbyDate_clean.xlsx)
 
 ### Documentation (JSON)
 ```[
