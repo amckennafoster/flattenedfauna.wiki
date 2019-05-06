@@ -1113,7 +1113,7 @@
 [Black_Bear_Roadkill.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145025/Black_Bear_Roadkill.xlsx)
 
 ### After 
-[Black_Bear_RoadkillByDecDate.xlsx](https://github.com/amckennafoster/flattenedfauna/files/3145021/Black_Bear_RoadkillByDecDate.xlsx)
+
 
 ### Documentation (JSON)
 ```[
@@ -1207,6 +1207,23 @@
         }
       ]
     }
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Black_Bear_Roadkill using expression grel:value + \", \" + cells[\"Column\"].value",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Black_Bear_Roadkill",
+    "expression": "grel:value + \", \" + cells[\"Column\"].value",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove column Column",
+    "columnName": "Column"
   }
 ]
-```
