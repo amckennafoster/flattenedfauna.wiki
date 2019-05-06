@@ -3,6 +3,7 @@
 All tabular datasets will be subject to cleaning prior to being made available through the repository
 
 Cleaning will include, as appropriate to each dataset:
+
         -Removal of special characters
        - Removal of blank rows and columns
         -Standardization of case across column names and values
@@ -10,6 +11,7 @@ Cleaning will include, as appropriate to each dataset:
         -Standardization of recurring values within columns through faceting, clustering, and merging, including standardization of missing values as ~whitespace~ **"Null"**
         -Removal of commas and other punctuation marks or symbols (i.e. "%", "$") from numeric values
         -Trimming of whitespaces from text values
+
 When necessary, tabular data extracted from non-tabular datasets or spreadsheet files containing extensive formatting will be subject to additional cleaning in order to ensure appropriate conversion, including, as needed:
         -Transformation of subdividing/subheader rows to column values to ensure clarity and machine-readability
         -Removal of footnotes and other explanatory text
