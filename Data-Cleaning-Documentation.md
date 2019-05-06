@@ -1,3 +1,38 @@
+##  Cleaning Procedure?  This is from the R3 project.  I bolded things I think should change.
+    All tabular datasets will be subject to cleaning prior to being made available through the repository
+    Cleaning will include, as appropriate to each dataset:
+        Removal of special characters
+        Removal of blank rows and columns
+        Standardization of case across column names and values
+        Splitting of multi-value columns
+        Standardization of recurring values within columns through faceting, clustering, and merging, including standardization of missing values as *"Null"*
+        Removal of commas and other punctuation marks or symbols (i.e. "%", "$") from numeric values
+        Trimming of whitespaces from text values
+    When necessary, tabular data extracted from non-tabular datasets or spreadsheet files containing extensive formatting will be subject to additional cleaning in order to ensure appropriate conversion, including, as needed:
+        Transformation of subdividing/subheader rows to column values to ensure clarity and machine-readability
+        Removal of footnotes and other explanatory text
+    Formatting of certain value types will be standardized across all repository datasets:
+        Dates
+            Dates will be consolidated into a single column, with values taking the format *YYYY-MMM-DD* (omitting the month and/or day elements when unavailable)
+        Addresses
+            Address components will be standardized into separate values across the following columns:
+                Street Address
+                City
+                State
+                Zip Code
+        Geospatial Coordinates
+            Geospatial coordinates will be standardized for display as both:
+                ~Tuples ("(Latitude, Longitude)") in a "Location" column~ *(This is a waste of storage space)*
+                Individual coordinates in separate "Latitude" and "Longitude" columns
+    Specific cleaning procedures applied to each dataset will be documented
+        R3 will maintain files reflecting the detailed cleaning history of each published dataset, which will be made available upon request
+        Dataset version metadata will include a summary of data cleaning
+    Standardized cleaning templates and scripts will be developed for repeated application to serially-produced, uniformly-formatted datasets relevant to the repository, such as annual or quarterly reports
+
+
+
+
+
 ## Cincinnati 311 Calls
 
 ### Before
