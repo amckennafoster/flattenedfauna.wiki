@@ -20,7 +20,7 @@ Finalize metadata terms/schema
 
 Prioritize metadata terms (not the same as variables?)
 
-Notes from meeting with Nic
+**Notes from meeting with Nic**
 How far to go with metadata--Is this mediated deposit? Yes. Answer, it depends on what responsibility do we want to take? One option, is that metadata describing a dataset follows DwC metadata, so we could provide guidance and require them to follow DwC. Link to terms. Show a simple table. Law enforcement included. Include core elements and optional elements depending on data type. Format, data range, creator, rights, institutional owner. Example of requirements. Variables should align with the standard we expect. If not, if there are extra variables, or composite in nature, WE would need to decide whether to ingest that data, and what the value of that would be. Help us understand what about that dataset would connect to other data sets. Onus on curators over depositors, want to (XML validated DwC, they would likely do it wrong. So set them up for success, but we need to do the packaging. Impossible to reverse engineer. What can we expect stakeholders to give us, and what do we want to collect at the point of handoff that will allow us to work with data in a meaningful way. Look at different resources, think about what it would take to ingest. 
 
 The written report is more like the product we could give our users, the "presentation" would be a brief reflection about what we got from the project. 
@@ -29,3 +29,7 @@ Clean data, with a metadata record, normalized data, "proof of concept." Dataver
 Exercise for metadata application profile week, week 7, asking to attend to what might be a set of elements used for the collection and then the things additional to that. What's relevant to our work is that drawing on namespaces, def of standard that live on the wb. ex UR: string for DCMI author. Map each element in our schema to an element that exists in standard format. NW can help us think through creating a namespace. 
 
 EML has an encoding standard beside its at value pair definitions EML more comprehensive. DwC will have more generic defs mapped to a namespace that stand for higher level concepts. Implementation of one DwC record could take many different encodings, JSON or XLML. JSON would be easier. Both are written for item and collection level occurrence. Ex one species record. Computing against metadata vs computing against data (where data would be the specimin). 
+
+**Post meeting with Nic notes:** Let's clean data, write a protocol, and then clean data based on our protocol. 
+Andrew mentions types of data, specific and incidental, and then metadata. 
+Lily mentions that some datasets are species specific and some are roadkill specific. 
