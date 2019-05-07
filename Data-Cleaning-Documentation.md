@@ -1,4 +1,10 @@
-### Cleaning Procedure?  This is from the R3 project.  I bolded things I think should change.
+## On this Page:
+  - Possible data cleaning protocol (thanks to R3)
+  - Cincinnati Data cleaning
+  - Colorado Cougar cleaning
+  - Florida black bear cleaning
+
+#### Cleaning Procedure?  This is from the R3 project.  I bolded things I think should change.
 
 **We'll need to add in details about species identification fields**
 
