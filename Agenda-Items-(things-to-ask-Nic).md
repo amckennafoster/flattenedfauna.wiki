@@ -1,5 +1,5 @@
 This is a place to jot down questions for each meeting when applicable. 
-CM asks—Is this a sort of plan we are going to present for approval? 
+
 ## Team Meeting 5/6
 **What we've decided:** We might clean the metadata, documentation at the document level, will educate the depositor on how to clean the data best, Will only check the validity of the required data. 
 
