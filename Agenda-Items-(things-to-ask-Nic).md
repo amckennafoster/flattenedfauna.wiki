@@ -9,8 +9,11 @@ We might clean the metadata, documentation at the document level, will educate t
 
 Finalize required variable list—Christy will look at DwC again. Is there capacity to include all variables? (Police report data won't be able to be visited.)
 
-What is the deliverable? Is the protocol our deliverable? Or is a mini dataVerse our deliverable? R3 decided to post a data collection in GitHub. 
+For Tuesday's Meeting: Clarify the deliverable and what the protocol is compared to the report. What is enough and what is too much? 
 
+Get advice on how to deal with required metadata, vs. optional. Scope of metadata that we control. 
+
+Still working on these tasks: 
 Data dictionary template with terms/variables
 
 Finalize metadata terms/schema
