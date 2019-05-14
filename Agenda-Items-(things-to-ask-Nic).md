@@ -1,4 +1,10 @@
 This is a place to jot down questions for each meeting when applicable. 
+## Team Meeting 5/13
+Finishing up metadata terms. 
+Andrew is going to finish up the architecture. 
+Lily is going to write an ingest protocol by the end of the week. Christy will try to ingest VT data over the weekend and troubleshoot the protocol. 
+Christy will synthesize the two documents into Flattened Fauna User Guide. 
+Still to do: metadata mock up for a dataset. 
 
 ## Team Meeting 5/6
 **What we've decided:** We might clean the metadata, documentation at the document level, will educate the depositor on how to clean the data best, Will only check the validity of the required data. 
