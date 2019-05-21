@@ -5,6 +5,21 @@ Christy is going to write up her ingestion process for VT.
 Andrew is going to write up another ingestion example.
 We are going to put several sample datasets in the Github. 
 
+Tuesday meeting with Nic...Metadata needs and schema and licensing look pretty complete. 
+Question about Versioning, DOI, When you mint a doi, you pick a vendor, usually datacite. Fill a metadataprofile for the data, mint the doi, up to us to maintain what it points at. Reconciliation service will go hit your Dois and mke sure they resolve to something...if it can't it pings you. Versioning can mint a new doi, or you can point the existing doi at the new thing. If you want to be able to see both things, you get a new doi. 
+
+DOI providers give you the choice to choose your own doi. Should you embed semantics in the doi. Nic says there should be no meaning in the identifier, semantically agnostic.
+
+Contingency planning: does it set up for failure or make it more secure. Consortia agree to LOCKSS principle, and agree to safeguard others' data if they fail. 
+[ANDS](https://www.ands.org.au/working-with-data/data-management/data-versioning)
+
+[Zenodo](https://blog.zenodo.org/2017/05/30/doi-versioning-launched/)
+
+In ingestion/curation section consider putting some of the steps we will take to tidy the data, how will we handle the data dictionary. 
+Don't do much more on the schema. 
+Try to have a solid draft of all the sections. 
+
+Metadata element for contact? 
 ## Team Meeting 5/13
 Finishing up metadata terms. 
 Andrew is going to finish up the architecture. 
