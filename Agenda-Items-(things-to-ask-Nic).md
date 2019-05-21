@@ -1,6 +1,6 @@
 
 This is a place to jot down questions for each meeting when applicable. 
-## Team Meeting 5/20
+##Team Meeting 5/20
 Question: Let's talk a little about versioning. 
 -Can DOI be version control? 
 Christy is going to write up her ingestion process for VT. 
