@@ -1,12 +1,10 @@
-# Team Meeting 5/20
+## Team Meeting 5/20
 Question: Let's talk a little about versioning. 
 Can DOI be version control? 
 Christy is going to write up her ingestion process for VT. 
 Andrew is going to write up another ingestion example.
 We are going to put several sample datasets in the Github. 
 
-##Rules for metadata—
-Document level: 
 ## Team Meeting 5/13
 Finishing up metadata terms. 
 Andrew is going to finish up the architecture. 
