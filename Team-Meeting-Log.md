@@ -1,3 +1,9 @@
+## Team Meeting 5/27
+Question for Nic: Explain the difference between element and term identifier in DC. 
+How do we put contact info in a metadata record? How are vcards transferred between applications? 
+What are your comments on the GitBook document? 
+
+
 ## Team Meeting 5/20
 Question: Let's talk a little about versioning. 
 Can DOI be version control? 
