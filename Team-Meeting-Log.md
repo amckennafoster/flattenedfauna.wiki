@@ -2,6 +2,7 @@
 Question for Nic: Explain the difference between element and term identifier in DC. 
 How do we put contact info in a metadata record? How are vcards transferred between applications? 
 What are your comments on the GitBook document? 
+Do you want a presentation? 
 
 
 ## Team Meeting 5/20
