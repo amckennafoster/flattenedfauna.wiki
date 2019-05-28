@@ -61,7 +61,7 @@ EML has an encoding standard beside its at value pair definitions EML more compr
 Andrew mentions types of data, specific and incidental, and then metadata. 
 Lily mentions that some datasets are species specific and some are roadkill specific. 
 
-## April 30, 2019
+## Team meeting 4/30
 **Meeting with Nic**
 
 Nic suggested we find some more datasets to characterize for our repository, create detailed data dictionaries for them, and mentioned something called a (something, something application--this is written down somewhere in my notes TBD). 
@@ -84,7 +84,7 @@ We all chose databases to explore and create dictionaries for. These data dictio
 
 Our user stories are quite good and we have at least one quotation from each designated user group. 
 
-## April 23, 2019
+## Team meeting 4/23
 Nic's comments: (note I don't know exactly what all of these mean, I'm recording what I wrote during the meeting). 
 A good direction for this project will be to "replicate" the example of the recycling repository. 
 -metadata schema
